@@ -1,16 +1,52 @@
-## Hi there 👋
 
-<!--
-**mahya17/mahya17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi, I'm Mahya 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Computer Science Student | Aspiring Software Engineer
+
+I’m passionate about programming, problem-solving, and exploring the world of Artificial Intelligence.
+
+**Learn · Build · Improve**
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Computer Science student interested in Software Engineering and AI.
+- 🐍 Currently learning Python and strengthening my programming fundamentals.
+- 💡 Interested in problem-solving, software development, and technology.
+- 🌱 Always curious, always learning, always building.
+
+## 🛠️ Technologies & Tools
+
+**Languages & Web**
+
+- Python
+- C#
+- JavaScript
+- HTML
+- CSS
+
+**Tools**
+
+- Git & GitHub
+- Visual Studio Code
+
+## 🚀 Featured Projects
+
+*Coming soon...*
+
+## 📫 Connect With Me
+
+- GitHub: [Mahya](https://github.com/mahya17)
+
+---
+
+<div align="center">
+
+*Building my future, one line of code at a time.*
+
+</div>
