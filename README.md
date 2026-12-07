@@ -1,5 +1,11 @@
 
 <div align="center">
+  <img src="assets/banner.png" width="100%" alt="Mahya Sabeghi - Software Engineering and AI" />
+</div>
+
+<br/>
+
+<div align="center">
 
 # Hi, I'm Mahya 👋
 
