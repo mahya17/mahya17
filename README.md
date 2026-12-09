@@ -26,7 +26,27 @@ I’m passionate about programming, problem-solving, and exploring the world of 
 - 💡 Interested in problem-solving, software development, and technology.
 - 🌱 Always curious, always learning, always building.
 
-## 🛠️ Technologies & Tools
+
+<h2 align="left">🛠️ Tech Stack</h2>
+
+<h3 align="left">Languages & Web</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cs,js,html,css" />
+</p>
+
+<h3 align="left">Tools & Development</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+<h3 align="left">Currently Learning</h3>
+
+<p align="left">
+  Python · Object-Oriented Programming · Machine Learning
+</p>
+
 
 **Languages & Web**
 
